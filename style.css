@@ -1,0 +1,261 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    line-height: 1.6;
+    background-color: #111;
+    color: white;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #000;
+    padding: 12px 24px;
+    height: 60px;
+}
+.logo img {
+    height: 40px;
+    width: auto;
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+.nav-links a {
+    text-decoration: none;
+    font-weight: bold;
+    color: white;
+    transition: color 0.3s;
+}
+.nav-links a:hover {
+    color: red;
+}
+.nav-links a.active {
+    color: red;
+    border-bottom: 3px solid red;
+}
+
+.best-team {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: url('https://e0.pxfuel.com/wallpapers/360/15/desktop-wallpaper-manchester-united-team-manchester-united-2008.jpg') center/cover no-repeat;
+    height: 90vh;
+}
+.best-team::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+}
+.aig {
+    position: relative;
+    color: white;
+    text-shadow: 1px 1px 4px black;
+}
+.best-team h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.content {
+    display: flex;
+    gap: 20px;
+    padding: 28px;
+    background: #222;
+    width: 100%; 
+}
+article {
+    flex: 1;
+    background: #333;
+    padding: 16px;
+    border-radius: 5px;
+}
+.short-preview {
+    flex: 2;
+    background: url('https://i.pinimg.com/736x/d6/06/99/d60699dbbc58ec04c2bb42159ab41165.jpg') center/cover no-repeat;
+    padding: 16px;
+    height: 500px;
+    border-radius: 5px;
+    text-align: center;
+    color: white;
+}
+aside {
+    flex: 1;
+    background: rgba(255,255,255,0.1);
+    padding: 16px;
+    border-radius: 5px;
+    text-align: center;
+}
+aside img {
+    width: 100%;
+    max-width: 350px;
+    border-radius: 8px;
+}
+
+.gallery-title {
+    text-align: center;
+    font-size: 28px;
+    margin: 20px 0;
+    color: crimson;
+}
+.gallery {
+    margin: 0;
+    padding: 20px;
+    width: 100%;
+}
+.gallery h2 {
+    margin-bottom: 15px;
+    font-size: 22px;
+    color: white;
+    border-left: 5px solid red;
+    padding-left: 8px;
+}
+.gallery-pic {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+.gallery-pic figure {
+    width: 100%;
+    background: #111;
+    text-align: center;
+    color: #ccc;
+}
+.gallery-pic img {
+    width: 100%;
+    border-bottom: 3px solid white;
+}
+.gallery-pic img:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+.gallery-pic figcaption {
+    padding: 8px;
+    font-size: 16px;
+}
+
+.banner {
+    position: relative;
+    text-align: center;
+    padding: 60px 20px;
+    margin-bottom: 30px;
+    background: url('https://pbs.twimg.com/media/Go9TTufWkAACGd0.jpg') center/cover no-repeat;
+}
+
+.banner h1, .banner p {
+    position: relative;
+}
+.banner h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: white;
+}
+.banner p {
+    font-size: 20px;
+    max-width: 900px;
+    margin: auto;
+    color: #ddd;
+}
+main section {
+    padding: 40px 20px;
+    width: 100%; 
+    margin: auto;
+}
+.about, .mission {
+    border-radius: 8px;
+    padding: 30px;
+    margin: 20px auto;
+    width: 90%; 
+    max-width: 1200px; 
+}
+.about h2, .mission h2 {
+    color: red;
+    margin-bottom: 12px;
+}
+.about p, .mission p {
+    color: antiquewhite;
+    margin-bottom: 14px;
+}
+.contact {
+    text-align: center;
+    margin: 20px;
+}
+.anthem p {
+    margin: 5px 0;
+    font-style: italic;
+    color: red;
+    font-size: 18px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: black;
+    margin-top: 40px;
+    font-size: 14px;
+    color: white;
+}
+footer a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+footer a:hover {
+    color: red;
+}
+
+.social-sites {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 10px;
+}
+.social-sites a {
+    font-size: 24px;
+    color: white;
+    padding: 8px;
+    border-radius: 50%;
+}
+.social-sites a:hover {
+    color: red;
+    background: #b30000;
+}
+
+@media (max-width: 768px) {
+    .content {
+    flex-direction: column;
+    }
+    .gallery-pic figure {
+    width: 100%;
+    }
+    .banner h1 {
+    font-size: 28px;
+    }
+}
+@media (min-width: 600px) {
+    .gallery-pic figure {
+    width: 48%;
+    }
+}
+@media (min-width: 900px) {
+    .gallery-pic figure {
+    width: 30%;
+    }
+}
+@media (min-width: 768px) {
+    .about-mission {
+    display: flex;
+    gap: 20px;
+    }
+}
